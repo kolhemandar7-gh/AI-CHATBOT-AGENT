@@ -13,3 +13,5 @@ langgraph
 
 tavily-python
 groq
+
+SpeechRecognition
