@@ -305,7 +305,7 @@ if final_prompt:
         with st.spinner("Thinking..."):
 
             response = requests.post(
-                "http://127.0.0.1:8000/chat",
+                https://ai-chatbot-agent-ee77.onrender.com/chat,
                 json=payload
             )
 
