@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+pydantic
+
+langchain
+langchain-core
+langchain-groq
+langchain-tavily
+langgraph
+
+tavily-python
+groq
