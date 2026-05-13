@@ -305,7 +305,7 @@ if final_prompt:
         with st.spinner("Thinking..."):
 
             response = requests.post(
-                https://ai-chatbot-agent-ee77.onrender.com/chat,
+                "https://ai-chatbot-agent-ee77.onrender.com/chat",
                 json=payload
             )
 
